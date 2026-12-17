@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "MoHamed-B-M",
-  "seed": "#F1913F",
-  "seedFromAvatar": true,
-  "scheme": "tonalSpot",
+  "seed": "#3DAA6B",
+  "seedFromAvatar": false,
+  "scheme": "expressive",
   "motion": true,
   "iconFill": true,
   "order": [
