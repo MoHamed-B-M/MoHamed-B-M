@@ -23,7 +23,7 @@
     "name": "",
     "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
-    "avatarShape": "cookie12",
+    "avatarShape": "soft",
     "chips": [
       {
         "icon": "location_on",
@@ -31,7 +31,11 @@
       },
       {
         "icon": "code",
-        "label": "TypeScript · Python"
+        "label": "Kotlin-Android"
+      },
+      {
+        "icon": "sports_esports",
+        "label": "League of Legends"
       }
     ]
   },

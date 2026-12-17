@@ -8,11 +8,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg"><img src="assets/stack-light.svg" width="100%" alt="Tech stack"></picture>
 
-<a href="https://github.com/MoHamed-B-M/java"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-java-dark.svg"><img src="assets/project-java-light.svg" width="49%" alt="java"></picture></a>&nbsp;<a href="https://github.com/MoHamed-B-M/PixelNest"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pixelnest-dark.svg"><img src="assets/project-pixelnest-light.svg" width="49%" alt="PixelNest"></picture></a>
+<a href="https://github.com/MoHamed-B-M/flambo"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-flambo-dark.svg"><img src="assets/project-flambo-light.svg" width="49%" alt="flambo"></picture></a>&nbsp;<a href="https://github.com/MoHamed-B-M/ZIM"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-zim-dark.svg"><img src="assets/project-zim-light.svg" width="49%" alt="ZIM"></picture></a>
 
-<a href="https://github.com/MoHamed-B-M/PixelNest-angular"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-pixelnest-angular-dark.svg"><img src="assets/project-pixelnest-angular-light.svg" width="49%" alt="PixelNest-angular"></picture></a>&nbsp;<a href="https://github.com/MoHamed-B-M/auralis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-auralis-dark.svg"><img src="assets/project-auralis-light.svg" width="49%" alt="auralis"></picture></a>
-
-<a href="https://github.com/MoHamed-B-M/my-photo-portfolio-"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-my-photo-portfolio-dark.svg"><img src="assets/project-my-photo-portfolio-light.svg" width="49%" alt="my-photo-portfolio-"></picture></a>&nbsp;<a href="https://github.com/MoHamed-B-M/FocusFlow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-focusflow-dark.svg"><img src="assets/project-focusflow-light.svg" width="49%" alt="FocusFlow"></picture></a>
+<a href="https://github.com/MoHamed-B-M/study4u"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-study4u-dark.svg"><img src="assets/project-study4u-light.svg" width="49%" alt="study4u"></picture></a>&nbsp;<a href="https://github.com/MoHamed-B-M/exphone"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/project-exphone-dark.svg"><img src="assets/project-exphone-light.svg" width="49%" alt="exphone"></picture></a>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg"><img src="assets/stats-light.svg" width="100%" alt="GitHub activity"></picture>
 
