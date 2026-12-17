@@ -1,0 +1,636 @@
+{
+ "key": "954b4872",
+ "stars": 135,
+ "contributions": 1917,
+ "repos": 41,
+ "followers": 10,
+ "languages": [
+  [
+   "Kotlin",
+   3036913
+  ],
+  [
+   "TypeScript",
+   1365829
+  ],
+  [
+   "Dart",
+   911462
+  ],
+  [
+   "PHP",
+   543434
+  ],
+  [
+   "HTML",
+   250559
+  ],
+  [
+   "Java",
+   230747
+  ],
+  [
+   "Python",
+   168868
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 3,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 21,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 11,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 34,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 26,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 8,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 14,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 63,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 9,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 15,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 31,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 22,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 7,
+    "day": 17,
+    "today": true
+   },
+   null,
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 11
+ },
+ "pins": [
+  {
+   "name": "java",
+   "url": "https://github.com/MoHamed-B-M/java",
+   "text": "all my my java-tp",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "PixelNest",
+   "url": "https://github.com/MoHamed-B-M/PixelNest",
+   "text": "a portfolio web have me photo with high quality with the ability to download",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "PixelNest-angular",
+   "url": "https://github.com/MoHamed-B-M/PixelNest-angular",
+   "text": "a version of PixelNest made with angular : smoother more responsive / new design system (material 3 expressive) / optimized",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "auralis",
+   "url": "https://github.com/MoHamed-B-M/auralis",
+   "text": "calm music player app",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "my-photo-portfolio-",
+   "url": "https://github.com/MoHamed-B-M/my-photo-portfolio-",
+   "text": "my images",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "FocusFlow",
+   "url": "https://github.com/MoHamed-B-M/FocusFlow",
+   "text": "A modern, minimal Pomodoro timer and productivity tracker designed to help you maintain focus and analyze your study habits. 🍅 ⚡",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": []
+  }
+ ],
+ "all": [
+  {
+   "name": "flambo",
+   "url": "https://github.com/MoHamed-B-M/flambo",
+   "text": "Flambo: Open-source Android Voice Recorder & Transcriber | Material 3 Expressive UI, Offline Speech-to-Text (Vosk), Noise Reduction & Live Waveforms",
+   "fork": false,
+   "stars": 53,
+   "language": "Kotlin",
+   "topics": [
+    "enhancer",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-expressive",
+    "material3",
+    "recorder",
+    "recorder-app",
+    "sound",
+    "speach-to-text"
+   ]
+  },
+  {
+   "name": "ZIM",
+   "url": "https://github.com/MoHamed-B-M/ZIM",
+   "text": "a material 3 expressive notes app",
+   "fork": false,
+   "stars": 15,
+   "language": "Kotlin",
+   "topics": [
+    "android-app",
+    "kotlin",
+    "local-first",
+    "markdown",
+    "material-design",
+    "material-expressive",
+    "material-you",
+    "material3",
+    "mobile-app",
+    "notes"
+   ]
+  },
+  {
+   "name": "study4u",
+   "url": "https://github.com/MoHamed-B-M/study4u",
+   "text": "A collaborative educational platform featuring a bold, manga-inspired Comic-Print design system, a sleek Pomodoro focus timer, and seamless academic tracking.",
+   "fork": false,
+   "stars": 13,
+   "language": "Dart",
+   "topics": [
+    "android",
+    "android-app",
+    "apps",
+    "cosmicdesign",
+    "educational",
+    "flutter",
+    "study",
+    "study-tools"
+   ]
+  },
+  {
+   "name": "exphone",
+   "url": "https://github.com/MoHamed-B-M/exphone",
+   "text": "a material 3 expressive dialer inspired by last google dialer design",
+   "fork": false,
+   "stars": 12,
+   "language": "Kotlin",
+   "topics": [
+    "contacts",
+    "dialer",
+    "dialer-app",
+    "google-phone-alternative",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-expressive",
+    "material3",
+    "open-source"
+   ]
+  },
+  {
+   "name": "Pdialer",
+   "url": "https://github.com/MoHamed-B-M/Pdialer",
+   "text": "a material 3 expressive dialer phone",
+   "fork": false,
+   "stars": 7,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Tempo",
+   "url": "https://github.com/MoHamed-B-M/Tempo",
+   "text": "A minimalist, modern alarm clock application built with Flutter.  Tempo is a high-fidelity clock app designed for simplicity and ease of use. Featuring an intuitive, wheel-based time selection interface and a clean, monochromatic aesthetic, Tempo streamlines how you manage your daily alarms.",
+   "fork": false,
+   "stars": 6,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "FocusFlow",
+   "url": "https://github.com/MoHamed-B-M/FocusFlow",
+   "text": "A modern, minimal Pomodoro timer and productivity tracker designed to help you maintain focus and analyze your study habits. 🍅 ⚡",
+   "fork": false,
+   "stars": 3,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "expressive-clock",
+   "url": "https://github.com/MoHamed-B-M/expressive-clock",
+   "text": "A modern clock experience powered by Material 3 Expressive — inspired by Google’s latest design system and crafted for a clean, expressive, and beautiful interface.",
+   "fork": false,
+   "stars": 2,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "stitch",
+   "url": "https://github.com/MoHamed-B-M/stitch",
+   "text": "Privacy-first Android authenticator. Fully local TOTP, encrypted on-device storage, no cloud, no accounts, no tracking. Built with Kotlin, Jetpack Compose, and Material 3 Expressive",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-app",
+    "authenticator",
+    "kotlin",
+    "local",
+    "material-expressive",
+    "material3",
+    "nocloud",
+    "privacy-first"
+   ]
+  },
+  {
+   "name": "pico",
+   "url": "https://github.com/MoHamed-B-M/pico",
+   "text": "Local-first image & video compressor. No cloud. No limits. 100% private.",
+   "fork": false,
+   "stars": 2,
+   "language": "JavaScript",
+   "topics": [
+    "cli",
+    "developer-tools",
+    "development-tools",
+    "free",
+    "image-compression",
+    "javascript",
+    "open-source",
+    "privacy",
+    "sharp",
+    "webp"
+   ]
+  },
+  {
+   "name": "Koda",
+   "url": "https://github.com/MoHamed-B-M/Koda",
+   "text": "A Material 3 Expressive Music and Video app for Android with YT Music Support",
+   "fork": true,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Fluent-Fold",
+   "url": "https://github.com/MoHamed-B-M/Fluent-Fold",
+   "text": "",
+   "fork": false,
+   "stars": 2,
+   "language": "C#",
+   "topics": []
+  },
+  {
+   "name": "CalmMusic",
+   "url": "https://github.com/MoHamed-B-M/CalmMusic",
+   "text": "offline music player made with md design",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "kairo",
+   "url": "https://github.com/MoHamed-B-M/kairo",
+   "text": "pomodoro timer web app build with react with minimalistic and unique design",
+   "fork": false,
+   "stars": 2,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "PixelNest-angular",
+   "url": "https://github.com/MoHamed-B-M/PixelNest-angular",
+   "text": "a version of PixelNest made with angular : smoother more responsive / new design system (material 3 expressive) / optimized",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "PixelNest",
+   "url": "https://github.com/MoHamed-B-M/PixelNest",
+   "text": "a portfolio web have me photo with high quality with the ability to download",
+   "fork": false,
+   "stars": 2,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "Portfolio",
+   "url": "https://github.com/MoHamed-B-M/Portfolio",
+   "text": "portfolio",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "komi-store",
+   "url": "https://github.com/MoHamed-B-M/komi-store",
+   "text": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "RivoPhoneApp",
+   "url": "https://github.com/MoHamed-B-M/RivoPhoneApp",
+   "text": "Rivo is an Android dialer built with Material 3 Expressive guidelines, with a focus on customization and a modern, intuitive calling experience.",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "MoHamed-B-M",
+   "url": "https://github.com/MoHamed-B-M/MoHamed-B-M",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Huda",
+   "url": "https://github.com/MoHamed-B-M/Huda",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "covoiturage",
+   "url": "https://github.com/MoHamed-B-M/covoiturage",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "dustvalve_next",
+   "url": "https://github.com/MoHamed-B-M/dustvalve_next",
+   "text": "The best free software application for android music management. Uses Material you 3 expressive. Small, lightweight, extremely fast, well thought out for slow internet connections, compatibility for multiple sources.",
+   "fork": true,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "PixelMusic",
+   "url": "https://github.com/MoHamed-B-M/PixelMusic",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "profile-readme-generator",
+   "url": "https://github.com/MoHamed-B-M/profile-readme-generator",
+   "text": "🎨 Enhance your GitHub profile with this amazing tool, which allows you to create a personalized README quickly and easily. This profile README generator is the best you'll find 🚀",
+   "fork": true,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "java",
+   "url": "https://github.com/MoHamed-B-M/java",
+   "text": "all my my java-tp",
+   "fork": false,
+   "stars": 1,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "my-photo-portfolio-",
+   "url": "https://github.com/MoHamed-B-M/my-photo-portfolio-",
+   "text": "my images",
+   "fork": false,
+   "stars": 1,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "auralis",
+   "url": "https://github.com/MoHamed-B-M/auralis",
+   "text": "calm music player app",
+   "fork": false,
+   "stars": 1,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "TNspoT",
+   "url": "https://github.com/MoHamed-B-M/TNspoT",
+   "text": "Created with Builder.io",
+   "fork": false,
+   "stars": 1,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "MobilityMaster",
+   "url": "https://github.com/MoHamed-B-M/MobilityMaster",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Python",
+   "topics": []
+  },
+  {
+   "name": "FlamingoSank",
+   "url": "https://github.com/MoHamed-B-M/FlamingoSank",
+   "text": "少女投江",
+   "fork": true,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Google-phone-enhancement",
+   "url": "https://github.com/MoHamed-B-M/Google-phone-enhancement",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Projet-API",
+   "url": "https://github.com/MoHamed-B-M/Projet-API",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "TypeScript",
+   "topics": []
+  },
+  {
+   "name": "HelpDesk",
+   "url": "https://github.com/MoHamed-B-M/HelpDesk",
+   "text": "",
+   "fork": true,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "tools",
+   "url": "https://github.com/MoHamed-B-M/tools",
+   "text": "android app made with java",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "TP-SPRING",
+   "url": "https://github.com/MoHamed-B-M/TP-SPRING",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Java",
+   "topics": []
+  },
+  {
+   "name": "mini-cms",
+   "url": "https://github.com/MoHamed-B-M/mini-cms",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "PHP",
+   "topics": []
+  },
+  {
+   "name": "Meeqat",
+   "url": "https://github.com/MoHamed-B-M/Meeqat",
+   "text": "a material 3 expressive prayer time",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "Cinnamon",
+   "url": "https://github.com/MoHamed-B-M/Cinnamon",
+   "text": "🥨 Cinnamon is a 3 in 1 messages/contacts/dialer app aiming to combine communication experiences into one cohesive, beautiful and functional design!",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "Study4u_k",
+   "url": "https://github.com/MoHamed-B-M/Study4u_k",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "umihi-music",
+   "url": "https://github.com/MoHamed-B-M/umihi-music",
+   "text": "A simple Material YouTube Music player for Android made in Kotlin and Jetpack Compose",
+   "fork": true,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  }
+ ]
+}
