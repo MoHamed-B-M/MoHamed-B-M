@@ -1,9 +1,9 @@
 {
- "key": "1bd3a4ba",
- "stars": 136,
+ "key": "d555565b",
+ "stars": 137,
  "contributions": 1939,
  "repos": 41,
- "followers": 10,
+ "followers": 11,
  "languages": [
   [
    "Kotlin",
@@ -213,7 +213,7 @@
    "url": "https://github.com/MoHamed-B-M/flambo",
    "text": "Flambo: Open-source Android Voice Recorder & Transcriber | Material 3 Expressive UI, Offline Speech-to-Text (Vosk), Noise Reduction & Live Waveforms",
    "fork": false,
-   "stars": 53,
+   "stars": 54,
    "language": "Kotlin",
    "topics": [
     "enhancer",
