@@ -1,7 +1,7 @@
 {
- "key": "b7f9cb83",
+ "key": "712d4560",
  "stars": 137,
- "contributions": 1924,
+ "contributions": 1926,
  "repos": 41,
  "followers": 11,
  "languages": [
@@ -116,7 +116,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 2,
     "day": 21,
     "today": true
    },
@@ -128,46 +128,10 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 11
  },
  "pins": [
-  {
-   "name": "java",
-   "url": "https://github.com/MoHamed-B-M/java",
-   "text": "all my my java-tp",
-   "fork": false,
-   "stars": 1,
-   "language": "Java",
-   "topics": []
-  },
-  {
-   "name": "PixelNest",
-   "url": "https://github.com/MoHamed-B-M/PixelNest",
-   "text": "a portfolio web have me photo with high quality with the ability to download",
-   "fork": false,
-   "stars": 2,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "PixelNest-angular",
-   "url": "https://github.com/MoHamed-B-M/PixelNest-angular",
-   "text": "a version of PixelNest made with angular : smoother more responsive / new design system (material 3 expressive) / optimized",
-   "fork": false,
-   "stars": 2,
-   "language": "HTML",
-   "topics": []
-  },
-  {
-   "name": "auralis",
-   "url": "https://github.com/MoHamed-B-M/auralis",
-   "text": "calm music player app",
-   "fork": false,
-   "stars": 1,
-   "language": "HTML",
-   "topics": []
-  },
   {
    "name": "my-photo-portfolio-",
    "url": "https://github.com/MoHamed-B-M/my-photo-portfolio-",
@@ -185,6 +149,74 @@
    "stars": 3,
    "language": "TypeScript",
    "topics": []
+  },
+  {
+   "name": "Tempo",
+   "url": "https://github.com/MoHamed-B-M/Tempo",
+   "text": "A minimalist, modern alarm clock application built with Flutter.  Tempo is a high-fidelity clock app designed for simplicity and ease of use. Featuring an intuitive, wheel-based time selection interface and a clean, monochromatic aesthetic, Tempo streamlines how you manage your daily alarms.",
+   "fork": false,
+   "stars": 6,
+   "language": "Dart",
+   "topics": []
+  },
+  {
+   "name": "flambo",
+   "url": "https://github.com/MoHamed-B-M/flambo",
+   "text": "Flambo: Open-source Android Voice Recorder & Transcriber | Material 3 Expressive UI, Offline Speech-to-Text (Vosk), Noise Reduction & Live Waveforms",
+   "fork": false,
+   "stars": 54,
+   "language": "Kotlin",
+   "topics": [
+    "enhancer",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-expressive",
+    "material3",
+    "recorder",
+    "recorder-app",
+    "sound",
+    "speach-to-text"
+   ]
+  },
+  {
+   "name": "exphone",
+   "url": "https://github.com/MoHamed-B-M/exphone",
+   "text": "a material 3 expressive dialer inspired by last google dialer design",
+   "fork": false,
+   "stars": 12,
+   "language": "Kotlin",
+   "topics": [
+    "contacts",
+    "dialer",
+    "dialer-app",
+    "google-phone-alternative",
+    "jetpack-compose",
+    "kotlin",
+    "material-design",
+    "material-expressive",
+    "material3",
+    "open-source"
+   ]
+  },
+  {
+   "name": "stitch",
+   "url": "https://github.com/MoHamed-B-M/stitch",
+   "text": "Privacy-first Android authenticator. Fully local TOTP, encrypted on-device storage, no cloud, no accounts, no tracking. Built with Kotlin, Jetpack Compose, and Material 3 Expressive",
+   "fork": false,
+   "stars": 2,
+   "language": "Kotlin",
+   "topics": [
+    "android",
+    "android-app",
+    "authenticator",
+    "kotlin",
+    "local",
+    "material-expressive",
+    "material3",
+    "nocloud",
+    "privacy-first"
+   ]
   }
  ],
  "all": [
