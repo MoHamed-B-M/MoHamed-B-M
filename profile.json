@@ -1,9 +1,9 @@
 {
   "version": 1,
   "login": "MoHamed-B-M",
-  "seed": "#3DAA6B",
-  "seedFromAvatar": false,
-  "scheme": "expressive",
+  "seed": "#F1923F",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
   "motion": true,
   "iconFill": true,
   "order": [
@@ -23,19 +23,15 @@
     "name": "",
     "subtitle": "I build interfaces and small useful tools.",
     "typing": true,
-    "avatarShape": "soft",
+    "avatarShape": "cookie12",
     "chips": [
       {
         "icon": "location_on",
         "label": "Earth"
       },
       {
-        "icon": "code",
-        "label": "Kotlin-Android"
-      },
-      {
         "icon": "sports_esports",
-        "label": "League of Legends"
+        "label": "league of legends"
       }
     ]
   },
@@ -44,11 +40,11 @@
     "items": [
       {
         "icon": "person",
-        "label": "Developer "
+        "label": "Developer and designer"
       },
       {
         "icon": "code",
-        "label": "Mostly frontend / android dev"
+        "label": "Mostly frontend"
       },
       {
         "icon": "palette",
@@ -71,20 +67,24 @@
             "label": "React"
           },
           {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
             "icon": "brand:kotlin",
-            "label": "Kotlin"
+            "label": "kotlin"
+          },
+          {
+            "icon": "brand:jetpackcompose",
+            "label": "jetpack compose"
           },
           {
             "icon": "brand:angular",
             "label": "Angular"
           },
           {
-            "icon": "brand:react",
-            "label": "React"
-          },
-          {
-            "icon": "brand:android",
-            "label": "Android"
+            "icon": "brand:flutter",
+            "label": "Flutter"
           }
         ]
       },
@@ -104,21 +104,35 @@
             "label": "GitHub Actions"
           },
           {
-            "icon": "brand:netlify",
-            "label": "Netlify"
+            "icon": "brand:androidstudio",
+            "label": "android studio"
           },
           {
-            "icon": "brand:linux",
-            "label": "linux"
+            "icon": "brand:opencode",
+            "label": "Opencode"
           }
         ]
       }
     ]
   },
   "projects": {
-    "source": "pinned",
-    "repos": [],
-    "overrides": {},
+    "source": "manual",
+    "repos": [
+      "flambo",
+      "exphone",
+      "ZIM",
+      "Tempo",
+      "study4u",
+      "stitch"
+    ],
+    "overrides": {
+      "ZIM": {
+        "shape": "flower"
+      },
+      "Tempo": {
+        "shape": "cookie12"
+      }
+    },
     "empty": "No description yet.",
     "fork": "Fork"
   },
@@ -143,11 +157,15 @@
     "items": [
       {
         "icon": "brand:telegram",
-        "url": "https://t.me/Bou5ress"
+        "url": "https://t.me/"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/"
       },
       {
         "icon": "brand:x",
-        "url": "https://x.com/Hamma403"
+        "url": "https://x.com/"
       }
     ],
     "variant": "chip",
@@ -159,13 +177,13 @@
       {
         "icon": "language",
         "label": "My website",
-        "url": "https://portfolio-seven-gamma-tq68uxztjv.vercel.app/https://example.com",
+        "url": "https://example.com",
         "style": "filled"
       },
       {
         "icon": "book_2",
         "label": "All repositories",
-        "url": "https://github.com/MoHamed-B-M?tab=repositories",
+        "url": "",
         "style": "tonal"
       }
     ]
